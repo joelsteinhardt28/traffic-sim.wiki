@@ -6,4 +6,4 @@ For a curve with first derivatives $x'$, $y'$ and second derivatives $x''$, $y''
 
 $$\kappa = \frac{\|x'y'' - y'x''\|}{(x'^2 + y'^2)^{3/2}}$$
 
-With the turning radius $r = 1/\kappa$, the maximum comfortable speed for the agent is $v_{max} = \sqrt{\mu g r} with gravity $g$ and friction coefficient $\mu$.
+With the turning radius $r = 1/\kappa$, the maximum comfortable speed for the agent is $v_{max} = \sqrt{\mu g r}$ with gravity $g$ and friction coefficient $\mu$.
